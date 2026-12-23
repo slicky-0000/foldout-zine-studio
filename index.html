@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Opening Foldout</title>
+<a href="/foldout/">Continue to Foldout</a>
+<script>
+const params=new URLSearchParams(location.search)
+params.delete('v')
+const link=document.querySelector('a')
+link.href='/foldout/'+(params.size?'?'+params:'')+location.hash
+location.replace(link.href)
+</script></html>
